@@ -47,9 +47,19 @@
 
 ### 멤버 개인 GitHub 계정과 연동
 
-- 저장소: [github.com/Leesannn/Noanswer3Brothers](https://github.com/Leesannn/Noanswer3Brothers)
+- 저장소: [github.com/ericsw2727/MLO_1st_SportsCompass](https://github.com/ericsw2727/MLO_1st_SportsCompass)
+- 원본 팀 저장소: [github.com/Leesannn/Noanswer3Brothers](https://github.com/Leesannn/Noanswer3Brothers)의 전체 커밋 이력을 그대로 옮겨 왔습니다.
 - 팀원별 작업 내용은 Git 커밋 이력으로 확인할 수 있습니다.
 - 기능 단위 브랜치 작업 후 통합 브랜치에서 전체 서비스를 검증합니다.
+
+### 브랜치
+
+| 브랜치 | 내용 |
+|---|---|
+| release | 최종 제출본 (이 README 기준) |
+| dev | 통합 개발 브랜치 |
+| main | 초기 MVP 시점의 기본 브랜치 |
+| akaza | 기능 작업 브랜치 |
 
 <a id="overview"></a>
 
@@ -234,7 +244,7 @@ main/
 - [고용24](https://www.work24.go.kr/)
 - [Kakao Maps API](https://apis.map.kakao.com/)
 - [Google Gemini API](https://ai.google.dev/)
-- [GitHub 저장소](https://github.com/Leesannn/Noanswer3Brothers)
+- [GitHub 저장소](https://github.com/ericsw2727/MLO_1st_SportsCompass)
 
 수집 데이터의 저작권과 이용 조건은 각 제공기관 정책을 따릅니다.
 
